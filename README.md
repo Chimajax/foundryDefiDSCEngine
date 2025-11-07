@@ -103,13 +103,13 @@ cast balance $USER
 * Note
 - This project was deployed and tested locally using Anvil.
 
-The user successfully:
+- You can successfully:
 
-- Minted 100 DSC backed by 100 WETH
+    - Mint any or 100 DSC backed by 100 WETH
 
-- Redeemed 50 WETH
+    - Redeem 50 WETH
 
-- Verified updated WETH balance after Depositing
+    - Verify updated WETH balance after Depositing
 
 * Gas estimation reverts indicate withdrawal guardrails (e.g., insufficient allowance, system health ratio).
 
